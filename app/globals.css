@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Keep your custom layers below if you have them */
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900;
+  }
+}
